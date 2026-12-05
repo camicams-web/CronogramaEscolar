@@ -1,0 +1,8 @@
+{
+  "name": "Meu Cronograma",
+  "description": "Organizador de estudos offline-first com cronograma diário, matérias e conteúdos, calendário de provas e relatório semanal.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
